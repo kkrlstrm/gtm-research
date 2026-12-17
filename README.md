@@ -157,7 +157,7 @@ only to each provider's own API — this engine never fetches a key over the net
 
 Part of a portfolio of **governed, AI-native GTM systems** — reference implementations and reusable patterns extracted from a private production stack. In that system this is the source-verified web-research engine that feeds targeting.
 
-**Full portfolio map → [github.com/kkrlstrm](https://github.com/kkrlstrm)**
+**Full portfolio map → [github.com/kkrlstrm](https://github.com/kkrlstrm)** · Built by [Kai Karlstrom](https://kaikarlstrom.com)
 
 Works with:
 - [gtm-pipeline](https://github.com/kkrlstrm/gtm-pipeline) — drops in as its cached research capability
